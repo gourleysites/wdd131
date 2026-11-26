@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokyo to Himeji: Three Cities of Japan</title>
+    <meta name="description" content="Website planning document for Tokyo to Himeji: Three Cities of Japan covering site purpose, visitor scenarios, color schema, typography, and wireframes.">
+    <meta name="author" content="Adam Gourley">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/siteplan.css">
+    <link rel="stylesheet" href="styles/siteplan-large.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="logo-badge" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="42" height="42">
+                    <path d="M10 18 Q32 23 54 18 L56 14 Q32 19 8 14 Z" fill="rgb(188, 0, 45)"/>
+                    <rect x="14" y="25" width="36" height="4" fill="rgb(29, 53, 87)"/>
+                    <rect x="19" y="18" width="5" height="32" fill="rgb(29, 53, 87)"/>
+                    <rect x="40" y="18" width="5" height="32" fill="rgb(29, 53, 87)"/>
+                    <rect x="30" y="19" width="4" height="7" fill="rgb(188, 0, 45)"/>
+                </svg>
+            </div>
+            <div class="header-text">
+                <p class="eyebrow">Website Planning Document</p>
+                <h1>Tokyo to Himeji: Three Cities of Japan</h1>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <section id="site-name">
+            <h2>Site Name</h2>
+            <p><strong>Tokyo to Himeji: Three Cities of Japan</strong> &mdash; highlights the three cities featured on the site (Tokyo, Kyoto, and Himeji) along Japan's main Honshu travel corridor, inspired by our honeymoon trip. The torii gate emblem above will appear in the header of every page.</p>
+            <p>Possible domain: <code class="domain-pill">tokyotohimeji.com</code></p>
+        </section>
+
+        <section id="site-purpose">
+            <h2>Site Purpose</h2>
+            <p>The site is an information hub and personal travel guide for visitors planning a trip to Tokyo, Kyoto, and Himeji. It showcases notable landmarks, cultural experiences, and practical tips for exploring each city.</p>
+        </section>
+
+        <section id="scenarios">
+            <h2>Scenarios</h2>
+            <ul>
+                <li>What are the top places to see and eat in Tokyo, Kyoto, and Himeji on a first trip to Japan?</li>
+                <li>How do you plan a visit to Himeji Castle alongside time in Kyoto or Tokyo?</li>
+                <li>Which spots fit history, traditional culture, or scenic views best?</li>
+            </ul>
+        </section>
+
+        <section id="color-schema">
+            <h2>Color Schema</h2>
+            <div class="swatch-grid">
+                <div class="swatch-card">
+                    <div class="swatch-color swatch-primary"></div>
+                    <div class="swatch-info">
+                        <strong>rgb(29, 53, 87)</strong>
+                        <span>Header, footer, headings</span>
+                    </div>
+                </div>
+                <div class="swatch-card">
+                    <div class="swatch-color swatch-bg"></div>
+                    <div class="swatch-info">
+                        <strong>rgb(248, 246, 242)</strong>
+                        <span>Page background</span>
+                    </div>
+                </div>
+                <div class="swatch-card">
+                    <div class="swatch-color swatch-accent"></div>
+                    <div class="swatch-info">
+                        <strong>rgb(188, 0, 45)</strong>
+                        <span>Accents, borders, highlights</span>
+                    </div>
+                </div>
+                <div class="swatch-card">
+                    <div class="swatch-color swatch-text"></div>
+                    <div class="swatch-info">
+                        <strong>rgb(31, 36, 33)</strong>
+                        <span>Paragraph text</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="typography">
+            <h2>Typography</h2>
+            <ul>
+                <li><strong>Montserrat:</strong> Applied to headings (<code>h1</code>, <code>h2</code>, <code>h3</code>) for clear titles and section hierarchy.</li>
+                <li><strong>Nunito:</strong> Applied to body paragraphs, lists, and navigation text for readable everyday copy.</li>
+            </ul>
+        </section>
+
+        <section id="wireframes">
+            <h2>Wireframes</h2>
+            <div class="wireframe-grid">
+                <figure>
+                    <figcaption>Mobile Home Page Layout</figcaption>
+                    <div class="wireframe-box">
+                        <div class="wf-block">Header &amp; Menu</div>
+                        <div class="wf-block">Hero Banner</div>
+                        <div class="wf-block">City Cards (Stacked)</div>
+                        <div class="wf-block">Trip Highlights</div>
+                        <div class="wf-block">Footer</div>
+                    </div>
+                </figure>
+                <figure>
+                    <figcaption>Desktop Home Page Layout</figcaption>
+                    <div class="wireframe-box">
+                        <div class="wf-block">Header &amp; Nav Bar</div>
+                        <div class="wf-block">Hero Banner</div>
+                        <div class="wf-row">
+                            <div class="wf-block">Tokyo</div>
+                            <div class="wf-block">Kyoto</div>
+                            <div class="wf-block">Himeji</div>
+                        </div>
+                        <div class="wf-block">Footer</div>
+                    </div>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Adam Gourley | Utah, United States</p>
+    </footer>
+</body>
+</html>

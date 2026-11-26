@@ -1,0 +1,17 @@
+@media (min-width: 700px) {
+    header {
+        padding: 1.75rem 1.5rem;
+    }
+
+    header h1 {
+        font-size: 1.85rem;
+    }
+
+    .swatch-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .wireframe-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
