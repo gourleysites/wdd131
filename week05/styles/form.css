@@ -1,0 +1,144 @@
+:root {
+    --primary-color: rgb(29, 53, 87);
+    --accent-color: rgb(188, 0, 45);
+    --background-color: rgb(248, 246, 242);
+    --surface-color: rgb(255, 255, 255);
+    --text-color: rgb(31, 36, 33);
+    --border-color: rgb(180, 186, 194);
+    --font-headings: 'Montserrat', sans-serif;
+    --font-main: 'Nunito', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-headings);
+    margin-top: 0;
+}
+
+header, footer {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 1.25rem 1rem;
+}
+
+main {
+    max-width: 640px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+.review-form,
+.confirmation {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.form-field {
+    margin-bottom: 1.25rem;
+}
+
+label,
+legend {
+    display: block;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.4rem;
+}
+
+fieldset {
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.85rem 1rem;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    font-family: var(--font-main);
+    font-size: 1rem;
+    color: var(--text-color);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+.rating-options,
+.checkbox-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.rating-options label,
+.checkbox-list label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--accent-color);
+}
+
+.optional {
+    font-weight: 400;
+    color: var(--text-color);
+    font-size: 0.9rem;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    font-family: var(--font-headings);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--surface-color);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--primary-color);
+}
+
+.confirmation a {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}

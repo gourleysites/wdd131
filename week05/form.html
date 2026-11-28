@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Form</title>
+    <meta name="description" content="Submit a product review including overall rating, installation date, useful features, and written feedback.">
+    <meta name="author" content="Adam Gourley">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Product Review Form</h1>
+    </header>
+
+    <main>
+        <form method="get" action="review.html" class="review-form">
+            <div class="form-field">
+                <label for="product">Product Name <span aria-hidden="true">*</span></label>
+                <select id="product" name="product" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
+            </div>
+
+            <fieldset class="form-field rating-group">
+                <legend>Overall Rating <span aria-hidden="true">*</span></legend>
+                <div class="rating-options">
+                    <label for="rating-1">
+                        <input type="radio" id="rating-1" name="rating" value="1" required>
+                        <span>&#9734; (1)</span>
+                    </label>
+                    <label for="rating-2">
+                        <input type="radio" id="rating-2" name="rating" value="2" required>
+                        <span>&#9734;&#9734; (2)</span>
+                    </label>
+                    <label for="rating-3">
+                        <input type="radio" id="rating-3" name="rating" value="3" required>
+                        <span>&#9734;&#9734;&#9734; (3)</span>
+                    </label>
+                    <label for="rating-4">
+                        <input type="radio" id="rating-4" name="rating" value="4" required>
+                        <span>&#9734;&#9734;&#9734;&#9734; (4)</span>
+                    </label>
+                    <label for="rating-5">
+                        <input type="radio" id="rating-5" name="rating" value="5" required>
+                        <span>&#9734;&#9734;&#9734;&#9734;&#9734; (5)</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="install-date">Date of Installation <span aria-hidden="true">*</span></label>
+                <input type="date" id="install-date" name="install-date" required>
+            </div>
+
+            <fieldset class="form-field">
+                <legend>Useful Features (Check all that apply)</legend>
+                <div class="checkbox-list">
+                    <label for="feat-durability">
+                        <input type="checkbox" id="feat-durability" name="features" value="durability">
+                        <span>Durability</span>
+                    </label>
+                    <label for="feat-ease">
+                        <input type="checkbox" id="feat-ease" name="features" value="ease-of-use">
+                        <span>Ease of Use</span>
+                    </label>
+                    <label for="feat-performance">
+                        <input type="checkbox" id="feat-performance" name="features" value="performance">
+                        <span>Performance</span>
+                    </label>
+                    <label for="feat-design">
+                        <input type="checkbox" id="feat-design" name="features" value="design">
+                        <span>Design</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="review-text">Written Review <span class="optional">(Optional)</span></label>
+                <textarea id="review-text" name="review-text" rows="5" placeholder="Share your experience with the product..."></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="user-name">User Name <span class="optional">(Optional)</span></label>
+                <input type="text" id="user-name" name="user-name" placeholder="Enter your name">
+            </div>
+
+            <div class="form-actions">
+                <input type="submit" value="Submit Review">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Adam Gourley | Utah, United States</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
