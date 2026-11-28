@@ -142,3 +142,21 @@ input[type="submit"]:hover {
 footer p {
     margin: 0.25rem 0;
 }
+
+@media (min-width: 600px) {
+    main {
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .review-form,
+    .confirmation {
+        padding: 2rem;
+    }
+
+    .rating-options {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
