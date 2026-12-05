@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cities &amp; Highlights | Tokyo to Himeji</title>
+    <meta name="description" content="Explore landmarks, cultural experiences, and favorite spots across Tokyo, Kyoto, and Himeji.">
+    <meta name="author" content="Adam Gourley">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/main-large.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-brand">
+                <span class="logo-badge" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="38" height="38">
+                        <path d="M10 18 Q32 23 54 18 L56 14 Q32 19 8 14 Z" fill="rgb(188, 0, 45)"/>
+                        <rect x="14" y="25" width="36" height="4" fill="rgb(29, 53, 87)"/>
+                        <rect x="19" y="18" width="5" height="32" fill="rgb(29, 53, 87)"/>
+                        <rect x="40" y="18" width="5" height="32" fill="rgb(29, 53, 87)"/>
+                        <rect x="30" y="19" width="4" height="7" fill="rgb(188, 0, 45)"/>
+                    </svg>
+                </span>
+                <span>Tokyo to Himeji</span>
+            </a>
+            <button id="menu-button" type="button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+            <nav id="primary-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="cities.html" aria-current="page">Cities &amp; Highlights</a>
+                <a href="planner.html">Trip Planner</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h1>Cities &amp; Highlights</h1>
+            <p>Filter landmarks and cultural stops by city, and save your favorite spots for your trip.</p>
+            <div class="filter-bar" role="group" aria-label="Filter highlights by city">
+                <button type="button" class="filter-btn active" data-city-filter="All">All Cities</button>
+                <button type="button" class="filter-btn" data-city-filter="Tokyo">Tokyo</button>
+                <button type="button" class="filter-btn" data-city-filter="Kyoto">Kyoto</button>
+                <button type="button" class="filter-btn" data-city-filter="Himeji">Himeji</button>
+            </div>
+        </section>
+
+        <section aria-labelledby="highlights-heading">
+            <h2 id="highlights-heading">Featured Landmarks &amp; Experiences</h2>
+            <div id="highlights-list" class="card-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> <span aria-hidden="true">🦊</span> Adam Gourley <span aria-hidden="true">🦊</span> Utah, United States</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References &amp; Image Credits</a></p>
+    </footer>
+</body>
+</html>

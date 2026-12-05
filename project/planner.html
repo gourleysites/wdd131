@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner | Tokyo to Himeji</title>
+    <meta name="description" content="Build a custom itinerary of stops across Tokyo, Kyoto, and Himeji and save your travel notes locally.">
+    <meta name="author" content="Adam Gourley">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/main-large.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-brand">
+                <span class="logo-badge" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" width="38" height="38">
+                        <path d="M10 18 Q32 23 54 18 L56 14 Q32 19 8 14 Z" fill="rgb(188, 0, 45)"/>
+                        <rect x="14" y="25" width="36" height="4" fill="rgb(29, 53, 87)"/>
+                        <rect x="19" y="18" width="5" height="32" fill="rgb(29, 53, 87)"/>
+                        <rect x="40" y="18" width="5" height="32" fill="rgb(29, 53, 87)"/>
+                        <rect x="30" y="19" width="4" height="7" fill="rgb(188, 0, 45)"/>
+                    </svg>
+                </span>
+                <span>Tokyo to Himeji</span>
+            </a>
+            <button id="menu-button" type="button" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+            <nav id="primary-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="cities.html">Cities &amp; Highlights</a>
+                <a href="planner.html" aria-current="page">Trip Planner</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h1>Trip Planner</h1>
+            <p>Add landmarks, neighborhoods, or food spots you want to visit in Tokyo, Kyoto, or Himeji. Your stops stay saved in this browser.</p>
+        </section>
+
+        <div class="planner-layout">
+            <section class="planner-card" aria-labelledby="add-stop-heading">
+                <h2 id="add-stop-heading">Add a Planned Stop</h2>
+                <form id="planner-form" method="get" action="planner.html">
+                    <div class="form-field">
+                        <label for="planner-city">City <span aria-hidden="true">*</span></label>
+                        <select id="planner-city" name="city" required>
+                            <option value="" disabled selected>Select a city ...</option>
+                            <option value="Tokyo">Tokyo</option>
+                            <option value="Kyoto">Kyoto</option>
+                            <option value="Himeji">Himeji</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="planner-place">Landmark or Activity <span aria-hidden="true">*</span></label>
+                        <input type="text" id="planner-place" name="place" placeholder="e.g., Senso-ji Temple or Himeji Castle" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="planner-notes">Notes or Time of Day</label>
+                        <textarea id="planner-notes" name="notes" rows="4" placeholder="e.g., Go early in the morning before crowds arrive"></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <input type="submit" value="Add Stop to Itinerary">
+                    </div>
+                </form>
+            </section>
+
+            <section class="planner-card" aria-labelledby="saved-stops-heading">
+                <h2 id="saved-stops-heading">Your Saved Itinerary</h2>
+                <ul id="saved-stops-list" class="saved-list"></ul>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> <span aria-hidden="true">🦊</span> Adam Gourley <span aria-hidden="true">🦊</span> Utah, United States</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References &amp; Image Credits</a></p>
+    </footer>
+</body>
+</html>
